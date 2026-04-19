@@ -32,5 +32,5 @@
 **🎮 [לחצו כאן כדי לשחק](https://yaelmessing447.github.io/Rush-Hour/)**
 
 ## 📝 קרדיטים
-**המשחק פותח ועוצב על ידי Yael Messing.**
+**המשחק פותח ועוצב על ידי Yael Messing & Efrat Ben Amram.**
 
